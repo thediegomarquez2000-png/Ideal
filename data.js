@@ -73,37 +73,8 @@ window.CLOSET_DATA = {
   }
 ],
 
-  // Wall 2 Return: angled view of the main wall and the corner return.
-  "wall-2": [
-  {
-    "id": "pure-walnut-return",
-    "collection": "Shinnoki",
-    "name": "Pure Walnut",
-    "note": "Corner return",
-    "images": {
-      "clear": "images/finishes/selected/pure-walnut-corner-return.webp",
-      "smoked": "images/finishes/selected/pure-walnut-corner-return.webp"
-    },
-    "thumbs": {
-      "clear": "images/finishes/selected/pure-walnut-corner-return-thumb.webp",
-      "smoked": "images/finishes/selected/pure-walnut-corner-return-thumb.webp"
-    }
-  },
-  {
-    "id": "ivory-infinite-oak-return",
-    "collection": "Shinnoki",
-    "name": "Ivory Infinite Oak",
-    "note": "Corner return",
-    "images": {
-      "clear": "images/finishes/selected/ivory-infinite-oak-corner-return.webp",
-      "smoked": "images/finishes/selected/ivory-infinite-oak-corner-return.webp"
-    },
-    "thumbs": {
-      "clear": "images/finishes/selected/ivory-infinite-oak-corner-return-thumb.webp",
-      "smoked": "images/finishes/selected/ivory-infinite-oak-corner-return-thumb.webp"
-    }
-  }
-],
+  // Wall 2: tab removed from the site (no renders).
+  "wall-2": [],
 
   // Master Design drawing set (revised 11 November 2026): one image per sheet, in PDF order.
   "master-design": {
